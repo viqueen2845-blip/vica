@@ -11,13 +11,32 @@ tombolPesan = "Kirim Pesan";
 
 konten = [
   {
-    gambar: "NamaFileGambar",
-    ucapan: "UcapanKalian",
+    gambar: "d6da61e0deb53fa9882dd2008f4f918d.gif",
+    ucapan: "Merry Christmas, Yerem! 🎄✨",
   },
+  {
+    gambar: "38ace8d5513ae88884a569b986d5ce91.gif",
+    ucapan: "Semoga Natalmu penuh sukacita dan damai"
+  }, 
+  {
+    gambar: "885e64bae92af2fdda2542c48318aa3c (1).gif",
+    ucapan: "Semoga selalu diberi kesehatan dan kebahagiaan",
+  },
+  {
+    gambar: "7a9046fffd1e8b8a89f20d55bf84bc69.gif",
+    ucapan: "Semoga segala urusanmu dipermudah dan harapanmu tercapai"
+  },
+  {
+    gambar: "685a9ef18358c2f7b843f83f68049b10.gif",
+    ucapan: "Tetap jadi pribadi yang baik dan selalu bersinar",
+  },
+  {
+    gambar: "9518975fcf3affd2914310fd9a75b402.gif",
+    ucapan: "Tuhan memberkati selalu! ❤️",
 ];
 
 musik = "musik.mp3";
-noWhatsapp = "6281xxx";
+noWhatsapp = "62895403283946";
 
 /*=========================*/
 </script><script>DekaTutorial(konten, musik, noWhatsapp, teksOpen, tombolPesan);</script></body></html>
